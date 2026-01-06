@@ -1,0 +1,85 @@
+Zone_Name,traffic_zone,is_south_zone,is_north_zone,Ward_Name,ward,ward_encoded,Ward_No,Total_Junctions,Operational_Signalized_Intersections,signalization_rate,signalization_gap,unsignalized_junctions,is_high_traffic,needs_signalization,junctions_per_ward,signalized_per_ward
+Traffic North,North,0,1,AMBALATHARA,AMBALATHARA,0,67,2,0,0.0,1.0,2,0,0,2,0
+Traffic North,North,0,1,Aarannoor ,Aarannoor ,3,93,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,BEEMAPALLY EAST,BEEMAPALLY EAST,5,77,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,CHAKAI,CHAKAI,6,86,1,1,1.0,0.0,0,0,0,1,1
+Traffic North,North,0,1,Edavacodu,Edavacodu,12,7,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,KAMALESWARAM,KAMALESWARAM,19,68,3,0,0.0,1.0,3,0,0,3,0
+Traffic North,North,0,1,Kachani,Kachani,25,10,2,0,0.0,1.0,2,0,0,2,0
+Traffic North,North,0,1,Kanjirampara,Kanjirampara,26,30,2,0,0.0,1.0,2,0,0,2,0
+Traffic North,North,0,1,Kodunganoor,Kodunganoor,28,37,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,MANIKYAVILAKAM,MANIKYAVILAKAM,35,75,2,0,0.0,1.0,2,0,0,2,0
+Traffic North,North,0,1,Nettayam,Nettayam,45,33,3,0,0.0,1.0,3,0,0,3,0
+Traffic North,North,0,1,P T P Nagar,P T P Nagar,46,38,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,PERUMTHANI,PERUMTHANI,49,84,1,1,1.0,0.0,0,0,0,1,1
+Traffic North,North,0,1,PETTAH ,PETTAH ,52,93,3,2,0.6666666666666666,0.3333333333333333,1,0,0,3,2
+Traffic North,North,0,1,POWNDUKADAVU,POWNDUKADAVU,54,99,10,8,0.8,0.2,2,1,0,10,8
+Traffic North,North,0,1,PUTHENPALLY,PUTHENPALLY,56,74,2,5,2.5,-1.5,-3,0,0,2,5
+Traffic North,North,0,1,Pangode,Pangode,59,86,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,Poojappura,Poojappura,62,89,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,SREEKANDESWARAM,SREEKANDESWARAM,63,83,4,2,0.5,0.5,2,1,0,4,2
+Traffic North,North,0,1,Sreekaryam,Sreekaryam,66,4,3,0,0.0,1.0,3,0,0,3,0
+Traffic North,North,0,1,Thirumala,Thirumala,70,87,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,VANCHIYOOR,VANCHIYOOR,74,82,3,6,2.0,-1.0,-3,0,0,3,6
+Traffic North,North,0,1,VIZHINJAM,VIZHINJAM,77,62,5,0,0.0,1.0,5,1,0,5,0
+Traffic North,North,0,1,Valiyavila,Valiyavila,78,41,3,0,0.0,1.0,3,0,0,3,0
+Traffic North,North,0,1,Valiyavila,Valiyavila,78,88,1,0,0.0,1.0,1,0,0,1,0
+Traffic North,North,0,1,Vattiyoorkavu,Vattiyoorkavu,79,36,4,0,0.0,1.0,4,1,0,4,0
+Traffic South Zone,South Zone,1,0,AMBALATHARA,AMBALATHARA,0,67,4,6,1.5,-0.5,-2,1,0,4,6
+Traffic South Zone,South Zone,1,0,ARANOOR,ARANOOR,1,46,3,0,0.0,1.0,3,0,0,3,0
+Traffic South Zone,South Zone,1,0,ATTUKAL,ATTUKAL,2,70,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1
+Traffic South Zone,South Zone,1,0,Attipra ,Attipra ,4,98,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,CHAKKAI,CHAKKAI,7,86,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1
+Traffic South Zone,South Zone,1,0,CHALA,CHALA,8,71,4,1,0.25,0.75,3,1,0,4,1
+Traffic South Zone,South Zone,1,0,CHALAI,CHALAI,9,71,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,Chandavila ,Chandavila ,10,2,1,2,2.0,-1.0,-1,0,0,1,2
+Traffic South Zone,South Zone,1,0,Chenkottukonam ,Chenkottukonam ,11,11,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Estate,Estate,13,53,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,FORT,FORT,14,80,5,4,0.8,0.2,1,1,0,5,4
+Traffic South Zone,South Zone,1,0,HARBAR,HARBAR,15,63,4,1,0.25,0.75,3,1,0,4,1
+Traffic South Zone,South Zone,1,0,Jagathi,Jagathi,16,44,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1
+Traffic South Zone,South Zone,1,0,KADAKAMPALLY,KADAKAMPALLY,17,92,5,0,0.0,1.0,5,1,0,5,0
+Traffic South Zone,South Zone,1,0,KALADY,KALADY,18,55,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,KANNAMOOLA,KANNAMOOLA,20,94,5,1,0.2,0.8,4,1,0,5,1
+Traffic South Zone,South Zone,1,0,KARAMANA,KARAMANA,21,45,4,1,0.25,0.75,3,1,0,4,1
+Traffic South Zone,South Zone,1,0,KARIKKAKAM,KARIKKAKAM,22,91,3,0,0.0,1.0,3,0,0,3,0
+Traffic South Zone,South Zone,1,0,KUNNUKUZHI,KUNNUKUZHI,23,26,3,3,1.0,0.0,0,0,0,3,3
+Traffic South Zone,South Zone,1,0,KURIYATHY,KURIYATHY,24,73,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Kazhakuttom ,Kazhakuttom ,27,1,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Kowdiar,Kowdiar,29,23,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,Kowdiyar,Kowdiyar,30,23,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1
+Traffic South Zone,South Zone,1,0,Kudappanakunnu,Kudappanakunnu,31,19,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Kunnukuzhi,Kunnukuzhi,32,26,7,3,0.42857142857142855,0.5714285714285714,4,1,1,7,3
+Traffic South Zone,South Zone,1,0,Kuravankonam,Kuravankonam,33,24,2,2,1.0,0.0,0,0,0,2,2
+Traffic South Zone,South Zone,1,0,MANACAUD,MANACAUD,34,72,2,2,1.0,0.0,0,0,0,2,2
+Traffic South Zone,South Zone,1,0,MEDICAL COLLEGE,MEDICAL COLLEGE,36,16,8,8,1.0,0.0,0,1,0,8,8
+Traffic South Zone,South Zone,1,0,MELAMCODE,MELAMCODE,37,56,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,MUDAVANMUKAL,MUDAVANMUKAL,38,47,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,MUTTADA,MUTTADA,39,18,3,3,1.0,0.0,0,0,0,3,3
+Traffic South Zone,South Zone,1,0,MUTTATHARA,MUTTATHARA,40,78,2,2,1.0,0.0,0,0,0,2,2
+Traffic South Zone,South Zone,1,0,Melamcode,Melamcode,41,56,6,4,0.6666666666666666,0.3333333333333333,2,1,0,6,4
+Traffic South Zone,South Zone,1,0,NEDUNGAD,NEDUNGAD,42,54,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Nalachira,Nalachira,43,14,4,3,0.75,0.25,1,1,0,4,3
+Traffic South Zone,South Zone,1,0,Nandancode ,Nandancode ,44,25,3,2,0.6666666666666666,0.3333333333333333,1,0,0,3,2
+Traffic South Zone,South Zone,1,0,PAPPANAMCODE,PAPPANAMCODE,47,52,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1
+Traffic South Zone,South Zone,1,0,PATTOM,PATTOM,48,17,12,13,1.0833333333333333,-0.08333333333333333,-1,1,0,12,13
+Traffic South Zone,South Zone,1,0,PERUNTHANNI,PERUNTHANNI,50,84,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,PETTAH,PETTAH,51,93,4,2,0.5,0.5,2,1,0,4,2
+Traffic South Zone,South Zone,1,0,POONKULAM,POONKULAM,53,58,3,0,0.0,1.0,3,0,0,3,0
+Traffic South Zone,South Zone,1,0,PUNCHAKKARI,PUNCHAKKARI,55,57,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Palayam,Palayam,57,27,11,7,0.6363636363636364,0.36363636363636365,4,1,0,11,7
+Traffic South Zone,South Zone,1,0,Pallichal Panchayath,Pallichal Panchayath,58,21,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,Pallichal Panchayath,Pallichal Panchayath,58,23,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,Patttom,Patttom,60,17,1,1,1.0,0.0,0,0,0,1,1
+Traffic South Zone,South Zone,1,0,Peroorkada,Peroorkada,61,31,3,3,1.0,0.0,0,0,0,3,3
+Traffic South Zone,South Zone,1,0,SREEVARAHAM,SREEVARAHAM,64,79,5,0,0.0,1.0,5,1,0,5,0
+Traffic South Zone,South Zone,1,0,Sasthamangalam,Sasthamangalam,65,22,3,0,0.0,1.0,3,0,0,3,0
+Traffic South Zone,South Zone,1,0,THAMPANOOR,THAMPANOOR,67,81,4,4,1.0,0.0,0,1,0,4,4
+Traffic South Zone,South Zone,1,0,THIRUVALLAM,THIRUVALLAM,68,65,4,1,0.25,0.75,3,1,0,4,1
+Traffic South Zone,South Zone,1,0,Thampanoor Ward,Thampanoor Ward,69,81,9,5,0.5555555555555556,0.4444444444444444,4,1,0,9,5
+Traffic South Zone,South Zone,1,0,Thuruthumoola,Thuruthumoola,71,32,1,0,0.0,1.0,1,0,0,1,0
+Traffic South Zone,South Zone,1,0,Thycadu,Thycadu,72,28,4,1,0.25,0.75,3,1,0,4,1
+Traffic South Zone,South Zone,1,0,ULLOOR,ULLOOR,73,6,4,4,1.0,0.0,0,1,0,4,4
+Traffic South Zone,South Zone,1,0,VELLAR,VELLAR,75,64,2,0,0.0,1.0,2,0,0,2,0
+Traffic South Zone,South Zone,1,0,VENGANOOR,VENGANOOR,76,59,2,0,0.0,1.0,2,0,0,2,0
+Traffic South Zone,South Zone,1,0,vazhuthakadu,vazhuthakadu,80,29,3,1,0.3333333333333333,0.6666666666666666,2,0,0,3,1

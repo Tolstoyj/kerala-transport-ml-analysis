@@ -1,0 +1,18 @@
+{
+  "analysis_date": "2026-01-05 16:57:33",
+  "datasets_analyzed": 8,
+  "total_records": 570,
+  "key_metrics": {
+    "total_licenses": 1123259,
+    "total_vehicles": 13570389,
+    "peak_bus_fleet": 1557,
+    "peak_daily_passengers": 266362,
+    "total_junctions": 246,
+    "ev_energy_consumed": 2286.6,
+    "total_offices": 129
+  },
+  "data_quality": {
+    "avg_missing_pct": 8.207883444075303,
+    "total_duplicates": 0
+  }
+}

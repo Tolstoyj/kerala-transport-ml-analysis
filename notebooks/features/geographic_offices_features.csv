@@ -1,0 +1,130 @@
+district,office_count,primary_zone,office_types
+Adkasthala(Perla),1,Nz,{'CP': np.int64(1)}
+Adoor,1,Sz,{'SRTO': np.int64(1)}
+Alappuzha,1,Sz,{'RTO': np.int64(1)}
+Alathur,1,C1,{'SRTO': np.int64(1)}
+Aluva,1,C2,{'SRTO': np.int64(1)}
+Amaravila(In),1,Sz,{'CP': np.int64(1)}
+Amaravila(Out),1,Sz,{'CP': np.int64(1)}
+Angamally,1,C2,{'SRTO': np.int64(1)}
+Ariankavu,1,Sz,{'CP': np.int64(1)}
+Attingal,1,Sz,{'RTO': np.int64(1)}
+Chalakkudy,1,C1,{'SRTO': np.int64(1)}
+Changanassery,1,C2,{'SRTO': np.int64(1)}
+Chengannur,1,Sz,{'SRTO': np.int64(1)}
+Cherthala,1,Sz,{'SRTO': np.int64(1)}
+Chittur,1,C1,{'SRTO': np.int64(1)}
+Computerised Driver Testing Track  Uzhavoor,1,C2,{'CDTT': np.int64(1)}
+Computerised Driver Testing Track Chevayoor,1,Nz,{'CDTT': np.int64(1)}
+Computerised Driver Testing Track Kannur,1,Nz,{'CDTT': np.int64(1)}
+Computerised Driver Testing Track Moovattupuzha,1,Nz,{'CDTT': np.int64(1)}
+Computerised Driver Testing Track Muttathara,1,Sz,{'CDTT': np.int64(1)}
+Computerised Driver Testing Track Parassala,1,Sz,{'CDTT': np.int64(1)}
+D.T.C Office Ernakulam,1,C2,{'DTC': np.int64(1)}
+D.T.C Office Kozhikode,1,Nz,{'DTC': np.int64(1)}
+D.T.C Office Thrissur,1,C1,{'DTC': np.int64(1)}
+D.T.C Office Trivandrum,1,Sz,{'DTC': np.int64(1)}
+Devikulam,1,C2,{'SRTO': np.int64(1)}
+Enforcement Office Alappuzha,1,Sz,{'EO': np.int64(1)}
+Enforcement Office Ernakulam,1,C2,{'EO': np.int64(1)}
+Enforcement Office Idukki,1,C2,{'EO': np.int64(1)}
+Enforcement Office Kannur,1,Nz,{'EO': np.int64(1)}
+Enforcement Office Kasargod,1,Nz,{'EO': np.int64(1)}
+Enforcement Office Kollam,1,Sz,{'EO': np.int64(1)}
+Enforcement Office Kottayam,1,C2,{'EO': np.int64(1)}
+Enforcement Office Kozhikkode,1,Nz,{'EO': np.int64(1)}
+Enforcement Office Malappuram,1,C1,{'EO': np.int64(1)}
+Enforcement Office Palakkad,1,C1,{'EO': np.int64(1)}
+Enforcement Office Pathanamthitta,1,Sz,{'EO': np.int64(1)}
+Enforcement Office Thiruvananthapuram,1,Sz,{'EO': np.int64(1)}
+Enforcement Office Thrissur,1,C2,{'EO': np.int64(1)}
+Enforcement Office Wayanad,1,Nz,{'EO': np.int64(1)}
+Ernakulam,1,C2,{'RTO': np.int64(1)}
+Gopalapuram,1,C1,{'CP': np.int64(1)}
+Govindapuram,1,C1,{'CP': np.int64(1)}
+Guruvayoor,1,C1,{'SRTO': np.int64(1)}
+Idukki,1,C2,{'RTO': np.int64(1)}
+Irinjalkkuda,1,C1,{'SRTO': np.int64(1)}
+Iritty,1,Nz,{'SRTO': np.int64(1)}
+Irity,1,Nz,{'CP': np.int64(1)}
+Kanhangad,1,Nz,{'SRTO': np.int64(1)}
+Kanjirappally,1,C2,{'SRTO': np.int64(1)}
+Kannur,1,Nz,{'RTO': np.int64(1)}
+Karunagapally,1,Sz,{'SRTO': np.int64(1)}
+Kasaragod,1,Nz,{'RTO': np.int64(1)}
+Kattakkada,1,Sz,{'SRTO': np.int64(1)}
+Kattikaulam,1,Nz,{'CP': np.int64(1)}
+Kayamkulam,1,Sz,{'SRTO': np.int64(1)}
+Kazhakuttom,1,Sz,{'SRTO': np.int64(1)}
+Kodungallor,1,C1,{'SRTO': np.int64(1)}
+Koduvally,1,Nz,{'SRTO': np.int64(1)}
+Kollam,1,Sz,{'RTO': np.int64(1)}
+Kothamangalam,1,C2,{'SRTO': np.int64(1)}
+Kottarakkara,1,Sz,{'SRTO': np.int64(1)}
+Kottayam,1,C2,{'RTO': np.int64(1)}
+Koyilandy,1,Nz,{'SRTO': np.int64(1)}
+Kozhikkode,1,Nz,{'RTO': np.int64(1)}
+Kumily,1,C2,{'CP': np.int64(1)}
+Kunnathur,1,Sz,{'SRTO': np.int64(1)}
+Kuttanad,1,Sz,{'SRTO': np.int64(1)}
+Malappuram,1,C1,{'RTO': np.int64(1)}
+Mallapally,1,Sz,{'SRTO': np.int64(1)}
+Mananthavadi,1,Nz,{'SRTO': np.int64(1)}
+Mannarkad,1,C1,{'SRTO': np.int64(1)}
+Mattancherry,1,C2,{'SRTO': np.int64(1)}
+Mavelikkara,1,Sz,{'SRTO': np.int64(1)}
+Meenakshipuram,1,C1,{'CP': np.int64(1)}
+Muthanga(Sulthan Bettery),1,Nz,{'CP': np.int64(1)}
+Muvattupuzha,1,C2,{'RTO': np.int64(1)}
+Nadappuni,1,C1,{'CP': np.int64(1)}
+Nanmanda,1,Nz,{'SRTO': np.int64(1)}
+Nedumangad,1,Sz,{'SRTO': np.int64(1)}
+Neeleswaram,1,Nz,{'CP': np.int64(1)}
+Neyyattinkara,1,Sz,{'SRTO': np.int64(1)}
+Nilamboor,1,C1,{'SRTO': np.int64(1)}
+North Paravur,1,C2,{'SRTO': np.int64(1)}
+Ns Thiruvananthapuram,1,Sz,{'RTO': np.int64(1)}
+Ottapallam,1,C1,{'SRTO': np.int64(1)}
+Pala,1,C2,{'SRTO': np.int64(1)}
+Palakkad,1,C1,{'RTO': np.int64(1)}
+Parassala,1,Sz,{'SRTO': np.int64(1)}
+Pathanamthitta,1,Sz,{'RTO': np.int64(1)}
+Pattambi,1,C1,{'SRTO': np.int64(1)}
+Perambra,1,Nz,{'SRTO': np.int64(1)}
+Perinthalmanna,1,C1,{'SRTO': np.int64(1)}
+Perumbavoor,1,C2,{'SRTO': np.int64(1)}
+Ponnani,1,C1,{'SRTO': np.int64(1)}
+Poovar,1,Sz,{'CP': np.int64(1)}
+Punalur,1,Sz,{'SRTO': np.int64(1)}
+Ranni,1,Sz,{'SRTO': np.int64(1)}
+Sulthanbathery,1,Nz,{'SRTO': np.int64(1)}
+Thalappadi(Manjeswaram),1,Nz,{'CP': np.int64(1)}
+Thalassery,1,Nz,{'SRTO': np.int64(1)}
+Thaliparamba,1,Nz,{'SRTO': np.int64(1)}
+Thiruvalla,1,Sz,{'SRTO': np.int64(1)}
+Thiruvananthapuram,1,Sz,{'RTO': np.int64(1)}
+Thodupuzha,1,C2,{'SRTO': np.int64(1)}
+Thriprayar,1,C1,{'SRTO': np.int64(1)}
+Thripunithura,1,C2,{'SRTO': np.int64(1)}
+Thrissur,1,C1,{'RTO': np.int64(1)}
+Tirur,1,C1,{'SRTO': np.int64(1)}
+Tirurangadi,1,C1,{'SRTO': np.int64(1)}
+Transport Commissionerate,1,Sz,{'DTC': np.int64(1)}
+Udumbavchola,1,C2,{'SRTO': np.int64(1)}
+Uzhavoor,1,C2,{'SRTO': np.int64(1)}
+Vadakancherry,1,C1,{'SRTO': np.int64(1)}
+Vadakara,1,Nz,{'RTO': np.int64(1)}
+Vaikom,1,C2,{'SRTO': np.int64(1)}
+Valayar(In),1,C1,{'CP': np.int64(1)}
+Valayar(Out),1,C1,{'CP': np.int64(1)}
+Vandiperiyar,1,C2,{'SRTO': np.int64(1)}
+Vazhikkadavu,1,C1,{'CP': np.int64(1)}
+Vehicle Testing Station Kozhikkode(Chevayoor),1,Nz,{'CVTS': np.int64(1)}
+Vehicle Testing Station Moovattupuzha,1,Nz,{'CVTS': np.int64(1)}
+Vehicle Testing Station Muttathara,1,Sz,{'CVTS': np.int64(1)}
+Vehicle Testing Station Parassala,1,Sz,{'CVTS': np.int64(1)}
+Vehicle Testing Station Uzhavoor,1,C2,{'CVTS': np.int64(1)}
+"Vehicle Testing Station, Kannur",1,Nz,{'CVTS': np.int64(1)}
+Velanthavalam,1,C1,{'CP': np.int64(1)}
+Vellarikkundu,1,Nz,{'SRTO': np.int64(1)}
+Wayanad,1,Nz,{'RTO': np.int64(1)}

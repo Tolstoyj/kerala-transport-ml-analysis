@@ -1,0 +1,30 @@
+{
+  "forecasting_date": "2026-01-05 16:48:48",
+  "models_trained": [
+    {
+      "task": "Bus Passenger Demand",
+      "model": "Linear Regression",
+      "test_mape": 25.808457020262875,
+      "test_rmse": 29885.051708904874
+    },
+    {
+      "task": "Bus Passenger Demand",
+      "model": "XGBoost",
+      "test_mape": 100.1844208941268,
+      "test_rmse": 111056.55520869215
+    },
+    {
+      "task": "Vehicle Registration",
+      "model": "Linear Regression",
+      "test_mape": 3.5940749695507384,
+      "test_rmse": 926.8759938974399
+    },
+    {
+      "task": "EV Charger Usage",
+      "model": "Linear Regression",
+      "test_mape": 130.5652493618484,
+      "test_rmse": 587.9212194789962
+    }
+  ],
+  "best_models": {}
+}
